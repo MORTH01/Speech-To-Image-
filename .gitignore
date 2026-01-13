@@ -1,0 +1,19 @@
+# python 
+.venv/
+__pycache__/
+*.pyc
+
+# outputs / generated files
+outputs/
+*.wav
+*.mp3
+*.m4a
+*.webm
+*.png
+
+#OS
+.DS_Store
+Thumbs.db
+
+#env secrets
+.env
